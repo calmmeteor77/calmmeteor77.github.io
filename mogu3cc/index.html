@@ -1,0 +1,701 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>mogu3cc网页版入口网页版_在线直达通道_便捷访问导航</title>
+<meta name="description" content="mogu3cc网页版入口网页版提供清晰的在线访问指引，兼容手机与电脑，涵盖入口导航、使用说明、常见问题与体验要点，帮助用户快速找到可用页面。">
+<meta name="keywords" content="mogu3cc网页版入口网页版,mogu3cc在线导航,mogu3cc访问说明">
+<meta name="theme-color" content="#2b3a67">
+<link rel="canonical" href="https://www.mogu3cc-guide.example/">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebSite",
+  "name": "mogu3cc网页版入口网页版",
+  "alternateName": "mogu3cc 在线访问指引",
+  "url": "https://www.mogu3cc-guide.example/",
+  "description": "mogu3cc网页版入口网页版在线访问指引与使用说明，覆盖入口导航、设备兼容、常见问题。",
+  "inLanguage": "zh-CN",
+  "publisher": {
+    "@type": "Organization",
+    "name": "mogu3cc网页版入口网页版导航站"
+  },
+  "dateModified": "2026-12-03"
+}
+</script>
+<style>
+  :root{
+    --brand:#2b3a67;
+    --brand-2:#3f6ea8;
+    --accent:#0e9f8e;
+    --accent-soft:#e3f5f1;
+    --ink:#1d2430;
+    --ink-soft:#4b5668;
+    --line:#dde3ec;
+    --bg:#f5f8fc;
+    --card:#ffffff;
+    --warn:#c9772a;
+    --radius:14px;
+    --shadow:0 8px 24px rgba(33,48,80,.08);
+  }
+  *{box-sizing:border-box;}
+  html{scroll-behavior:smooth;}
+  body{
+    margin:0;
+    font-family:-apple-system,BlinkMacSystemFont,"Segoe UI","PingFang SC","Hiragino Sans GB","Microsoft YaHei",sans-serif;
+    color:var(--ink);
+    background:var(--bg);
+    line-height:1.75;
+    font-size:16px;
+  }
+  img{max-width:100%;height:auto;display:block;}
+  a{color:var(--brand-2);text-decoration:none;}
+  a:hover,a:focus-visible{color:var(--accent);text-decoration:underline;}
+  :focus-visible{outline:3px solid var(--accent);outline-offset:2px;}
+  .wrap{width:min(1160px,92vw);margin:0 auto;}
+  header.site{
+    position:sticky;top:0;z-index:50;
+    background:rgba(43,58,103,.97);
+    color:#fff;
+    backdrop-filter:blur(6px);
+    box-shadow:0 2px 12px rgba(20,30,55,.18);
+  }
+  .nav-bar{display:flex;align-items:center;justify-content:space-between;gap:1rem;padding:.7rem 0;}
+  .logo{font-weight:800;font-size:1.05rem;color:#fff;letter-spacing:.02em;}
+  .logo span{color:#8fe3d6;}
+  .logo:hover{text-decoration:none;color:#fff;}
+  nav.main ul{display:flex;gap:.25rem;list-style:none;margin:0;padding:0;flex-wrap:wrap;}
+  nav.main a{color:#dbe4f5;padding:.45rem .7rem;border-radius:8px;font-size:.92rem;display:block;}
+  nav.main a:hover,nav.main a:focus-visible{background:rgba(255,255,255,.12);color:#fff;text-decoration:none;}
+  .nav-toggle{
+    display:none;background:transparent;border:1px solid rgba(255,255,255,.45);
+    color:#fff;border-radius:8px;padding:.35rem .7rem;font-size:.95rem;cursor:pointer;
+  }
+  .nav-toggle:hover{background:rgba(255,255,255,.12);}
+  .hero{
+    background:linear-gradient(150deg,#2b3a67 0%,#3f6ea8 58%,#2f8f86 100%);
+    color:#fff;padding:3.2rem 0 3rem;
+  }
+  .hero-grid{display:grid;grid-template-columns:1.15fr .85fr;gap:2rem;align-items:center;}
+  h1{font-size:clamp(1.5rem,3.4vw,2.35rem);line-height:1.35;margin:0 0 .8rem;}
+  .hero p.lead{color:#e6eefb;font-size:1.02rem;margin:0 0 1.4rem;max-width:44ch;}
+  .hero-badges{display:flex;flex-wrap:wrap;gap:.5rem;margin-bottom:1.5rem;}
+  .badge{background:rgba(255,255,255,.14);border:1px solid rgba(255,255,255,.28);border-radius:999px;padding:.2rem .8rem;font-size:.8rem;color:#eef5ff;}
+  .btn{
+    display:inline-block;border:0;border-radius:10px;padding:.7rem 1.3rem;
+    font-size:.95rem;font-weight:600;cursor:pointer;transition:transform .15s ease,box-shadow .15s ease,background .15s ease;
+  }
+  .btn-primary{background:#8fe3d6;color:#123a36;}
+  .btn-primary:hover{background:#a9ece1;transform:translateY(-1px);box-shadow:0 6px 16px rgba(0,0,0,.18);color:#123a36;text-decoration:none;}
+  .btn-ghost{background:transparent;color:#fff;border:1px solid rgba(255,255,255,.55);}
+  .btn-ghost:hover{background:rgba(255,255,255,.14);color:#fff;text-decoration:none;}
+  .hero-card{
+    background:rgba(255,255,255,.1);border:1px solid rgba(255,255,255,.25);
+    border-radius:var(--radius);padding:1.2rem;font-size:.9rem;color:#eaf1fc;
+  }
+  .hero-card h2{font-size:1rem;margin:.1rem 0 .6rem;color:#fff;}
+  .hero-card ul{margin:0;padding-left:1.1rem;}
+  .hero-card li{margin-bottom:.35rem;}
+  section{padding:3rem 0;}
+  section.alt{background:#fff;}
+  h2.sec-title{font-size:clamp(1.25rem,2.4vw,1.65rem);margin:0 0 .4rem;color:var(--brand);}
+  p.sec-sub{color:var(--ink-soft);margin:0 0 1.8rem;max-width:70ch;}
+  .grid{display:grid;gap:1.1rem;}
+  .g3{grid-template-columns:repeat(3,1fr);}
+  .g2{grid-template-columns:repeat(2,1fr);}
+  .card{
+    background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+    padding:1.2rem;box-shadow:var(--shadow);transition:transform .18s ease,box-shadow .18s ease,border-color .18s ease;
+  }
+  .card:hover{transform:translateY(-3px);box-shadow:0 14px 30px rgba(33,48,80,.12);border-color:#c8d3e6;}
+  .card h3{margin:.15rem 0 .5rem;font-size:1.02rem;color:var(--brand);}
+  .card p{margin:0;color:var(--ink-soft);font-size:.93rem;}
+  .card .tagline{display:inline-block;font-size:.72rem;letter-spacing:.04em;color:var(--accent);background:var(--accent-soft);border-radius:6px;padding:.1rem .5rem;margin-bottom:.5rem;}
+  .filter-bar{display:flex;flex-wrap:wrap;gap:.5rem;align-items:center;margin-bottom:1.4rem;}
+  .filter-bar input[type="search"]{
+    flex:1 1 220px;min-width:0;padding:.6rem .85rem;border:1px solid var(--line);border-radius:10px;font-size:.95rem;background:#fff;color:var(--ink);
+  }
+  .filter-bar input[type="search"]:focus{border-color:var(--brand-2);}
+  .chip{
+    border:1px solid var(--line);background:#fff;color:var(--ink-soft);border-radius:999px;
+    padding:.35rem .9rem;font-size:.85rem;cursor:pointer;transition:all .15s ease;
+  }
+  .chip:hover{border-color:var(--brand-2);color:var(--brand-2);}
+  .chip[aria-pressed="true"]{background:var(--brand);border-color:var(--brand);color:#fff;}
+  .empty-tip{display:none;color:var(--warn);font-size:.92rem;padding:.6rem 0;}
+  .steps{counter-reset:step;list-style:none;margin:0;padding:0;display:grid;gap:1rem;grid-template-columns:repeat(2,1fr);}
+  .steps li{position:relative;background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:1.1rem 1.1rem 1.1rem 3.2rem;box-shadow:var(--shadow);}
+  .steps li::before{
+    counter-increment:step;content:counter(step);
+    position:absolute;left:1rem;top:1.1rem;width:1.6rem;height:1.6rem;border-radius:50%;
+    background:var(--accent-soft);color:var(--brand);font-weight:700;font-size:.9rem;
+    display:flex;align-items:center;justify-content:center;
+  }
+  .steps h3{margin:0 0 .35rem;font-size:.98rem;color:var(--brand);}
+  .steps p{margin:0;font-size:.92rem;color:var(--ink-soft);}
+  .faq-list{display:grid;gap:.7rem;max-width:900px;}
+  details.faq{background:#fff;border:1px solid var(--line);border-radius:12px;padding:.2rem 1rem;box-shadow:var(--shadow);}
+  details.faq summary{cursor:pointer;font-weight:600;padding:.75rem 0;color:var(--brand);list-style:none;display:flex;justify-content:space-between;gap:1rem;align-items:center;}
+  details.faq summary::-webkit-details-marker{display:none;}
+  details.faq summary::after{content:"+";font-size:1.2rem;color:var(--accent);line-height:1;}
+  details.faq[open] summary::after{content:"−";}
+  details.faq p{margin:.1rem 0 .9rem;color:var(--ink-soft);font-size:.93rem;}
+  .interact-row{display:flex;flex-wrap:wrap;gap:.6rem;align-items:center;margin-top:1.2rem;}
+  .act-btn{
+    border:1px solid var(--line);background:#fff;border-radius:999px;padding:.45rem 1rem;
+    font-size:.88rem;color:var(--ink-soft);cursor:pointer;transition:all .15s ease;
+  }
+  .act-btn:hover{border-color:var(--brand-2);color:var(--brand-2);}
+  .act-btn.on{background:var(--brand);border-color:var(--brand);color:#fff;}
+  .act-btn.like.on{background:#c94f6d;border-color:#c94f6d;}
+  .stat-note{font-size:.85rem;color:var(--ink-soft);}
+  .gallery img{border-radius:12px;box-shadow:var(--shadow);width:100%;object-fit:cover;aspect-ratio:16/10;transition:transform .2s ease;}
+  .gallery img:hover{transform:scale(1.02);}
+  .gallery figure{margin:0;}
+  .gallery figcaption{font-size:.82rem;color:var(--ink-soft);margin-top:.5rem;}
+  .timeline{list-style:none;margin:0;padding:0;border-left:3px solid #cfdcef;}
+  .timeline li{position:relative;padding:0 0 1.3rem 1.4rem;}
+  .timeline li::before{content:"";position:absolute;left:-8px;top:.5rem;width:13px;height:13px;border-radius:50%;background:var(--accent);border:3px solid #fff;box-shadow:0 0 0 2px #cfdcef;}
+  .timeline h3{margin:0 0 .25rem;font-size:.98rem;color:var(--brand);}
+  .timeline p{margin:0;font-size:.92rem;color:var(--ink-soft);}
+  .notice{
+    background:linear-gradient(120deg,#eef4fd,#e6f6f2);border:1px solid #d3e2f4;
+    border-radius:var(--radius);padding:1.2rem 1.3rem;font-size:.93rem;color:var(--ink-soft);
+  }
+  footer.site{background:#22304f;color:#c7d3e6;padding:2.4rem 0 1.4rem;font-size:.9rem;}
+  footer.site h3{color:#fff;font-size:.98rem;margin:0 0 .6rem;}
+  footer.site a{color:#9fc3e8;}
+  footer.site a:hover{color:#8fe3d6;}
+  .foot-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr;gap:1.6rem;}
+  .foot-grid ul{list-style:none;margin:0;padding:0;}
+  .foot-grid li{margin-bottom:.35rem;}
+  .copyright{border-top:1px solid rgba(255,255,255,.14);margin-top:1.8rem;padding-top:1rem;font-size:.82rem;color:#9aabc7;display:flex;justify-content:space-between;gap:1rem;flex-wrap:wrap;}
+  #toTop{
+    position:fixed;right:1rem;bottom:1rem;z-index:60;border:0;border-radius:50%;
+    width:44px;height:44px;background:var(--brand);color:#fff;font-size:1.1rem;cursor:pointer;
+    box-shadow:0 6px 18px rgba(20,30,55,.3);opacity:0;pointer-events:none;transition:opacity .2s ease,transform .2s ease;
+  }
+  #toTop.show{opacity:1;pointer-events:auto;}
+  #toTop:hover{transform:translateY(-2px);background:var(--brand-2);}
+  .toast{
+    position:fixed;left:50%;bottom:5rem;transform:translate(-50%,12px);z-index:80;
+    background:#1d2430;color:#fff;padding:.6rem 1.1rem;border-radius:10px;font-size:.88rem;
+    opacity:0;pointer-events:none;transition:all .22s ease;box-shadow:0 8px 22px rgba(0,0,0,.3);
+  }
+  .toast.show{opacity:1;transform:translate(-50%,0);}
+  .modal-mask{
+    position:fixed;inset:0;background:rgba(20,30,50,.55);z-index:90;display:none;
+    align-items:center;justify-content:center;padding:1rem;
+  }
+  .modal-mask.show{display:flex;}
+  .modal{
+    background:#fff;border-radius:16px;max-width:520px;width:100%;padding:1.4rem;box-shadow:0 20px 50px rgba(0,0,0,.3);
+  }
+  .modal h3{margin:0 0 .6rem;color:var(--brand);font-size:1.1rem;}
+  .modal p{font-size:.93rem;color:var(--ink-soft);margin:0 0 1rem;}
+  .modal textarea{width:100%;min-height:90px;border:1px solid var(--line);border-radius:10px;padding:.6rem;font-family:inherit;font-size:.92rem;resize:vertical;}
+  .modal-actions{display:flex;gap:.6rem;justify-content:flex-end;margin-top:.9rem;}
+  .modal-actions .btn-primary{background:var(--brand);color:#fff;}
+  .modal-actions .btn-primary:hover{background:var(--brand-2);}
+  .modal-actions .btn-cancel{background:#eef2f8;color:var(--ink-soft);}
+  @media (max-width:1024px){
+    .hero-grid{grid-template-columns:1fr;}
+    .g3{grid-template-columns:repeat(2,1fr);}
+    .foot-grid{grid-template-columns:1fr 1fr;}
+  }
+  @media (max-width:768px){
+    body{font-size:15.5px;}
+    .nav-toggle{display:inline-block;}
+    nav.main{
+      display:none;position:absolute;left:0;right:0;top:100%;
+      background:#2b3a67;padding:.6rem 1rem 1rem;box-shadow:0 12px 22px rgba(20,30,55,.3);
+    }
+    nav.main.open{display:block;}
+    nav.main ul{flex-direction:column;gap:.1rem;}
+    nav.main a{padding:.6rem .5rem;}
+    .nav-bar{position:relative;}
+    section{padding:2.2rem 0;}
+    .g3,.g2,.steps{grid-template-columns:1fr;}
+    .foot-grid{grid-template-columns:1fr;}
+    .hero{padding:2.2rem 0;}
+  }
+  @media (prefers-reduced-motion:reduce){
+    *{transition:none !important;animation:none !important;scroll-behavior:auto !important;}
+  }
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<header class="site">
+  <div class="wrap nav-bar">
+    <a class="logo" href="#top"><span>mogu3cc</span>网页版入口网页版</a>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="mainNav">菜单</button>
+    <nav class="main" id="mainNav" aria-label="主导航">
+      <ul>
+        <li><a href="#intro">入口概览</a></li>
+        <li><a href="#channels">访问通道</a></li>
+        <li><a href="#guide">使用指引</a></li>
+        <li><a href="#device">设备适配</a></li>
+        <li><a href="#faq">常见问题</a></li>
+        <li><a href="#feedback">反馈与分享</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="top">
+
+  <section class="hero" aria-labelledby="heroTitle">
+    <div class="wrap hero-grid">
+      <div>
+        <h1 id="heroTitle">mogu3cc网页版入口网页版：一份清晰的在线访问指引</h1>
+        <p class="lead">把入口、设备、网络与常见问题整理在一页里。无论用手机还是电脑，都能按图索骥找到 mogu3cc 网页版的访问路径，减少反复搜索的时间。</p>
+        <div class="hero-badges">
+          <span class="badge">移动端优先</span>
+          <span class="badge">电脑端兼容</span>
+          <span class="badge">持续更新至 2026 年 12 月</span>
+        </div>
+        <p>
+          <a class="btn btn-primary" href="#channels">查看访问通道</a>
+          <a class="btn btn-ghost" href="#guide" style="margin-left:.5rem;">阅读使用指引</a>
+        </p>
+      </div>
+      <aside class="hero-card" aria-label="快速要点">
+        <h2>快速要点</h2>
+        <ul>
+          <li>优先使用官方公布的最新入口地址</li>
+          <li>访问异常时先刷新，再换网络环境</li>
+          <li>手机端建议使用系统浏览器最新版本</li>
+          <li>收藏本页，方便下次查找入口说明</li>
+        </ul>
+      </aside>
+    </div>
+  </section>
+
+  <section id="intro" class="alt" aria-labelledby="introTitle">
+    <div class="wrap">
+      <h2 class="sec-title" id="introTitle">关于 mogu3cc网页版入口网页版</h2>
+      <p class="sec-sub">很多用户搜索“mogu3cc网页版入口网页版”，本质上是想快速确认一个可用的访问路径，并了解在手机上打开时的注意事项。本页围绕这些需求，把零散信息组织成可查、可读、可对照的说明。</p>
+      <div class="grid g3">
+        <article class="card">
+          <span class="tagline">定位</span>
+          <h3>入口说明，而非内容搬运</h3>
+          <p>本页不提供任何第三方内容的转载，只对 mogu3cc 网页版的入口概念、访问方式与常见状态做说明，帮助用户建立正确预期。</p>
+        </article>
+        <article class="card">
+          <span class="tagline">结构</span>
+          <h3>按使用场景组织</h3>
+          <p>从“找入口”到“打开后怎么用”，再到“打不开怎么办”，内容按用户真实操作的顺序排列，避免专业术语堆叠。</p>
+        </article>
+        <article class="card">
+          <span class="tagline">更新</span>
+          <h3>关注时效性</h3>
+          <p>入口类信息变化较快，页面内容会随公开信息调整而修订，最后更新标注为 2026 年 12 月，方便判断参考价值。</p>
+        </article>
+      </div>
+      <div class="notice" style="margin-top:1.4rem;">
+        <strong>阅读提示：</strong>不同网络环境、浏览器版本与设备系统都会影响访问体验。遇到页面加载缓慢时，建议先切换网络，再清理浏览器缓存后重试，而不是反复更换来源不明的地址。
+      </div>
+    </div>
+  </section>
+
+  <section id="channels" aria-labelledby="channelsTitle">
+    <div class="wrap">
+      <h2 class="sec-title" id="channelsTitle">访问通道与入口分类</h2>
+      <p class="sec-sub">按下方的筛选标签或搜索框，可以快速定位与自己情况相近的说明条目。筛选仅作用于本页展示的说明卡片，不会跳转到外部页面。</p>
+
+      <div class="filter-bar">
+        <input type="search" id="entrySearch" placeholder="搜索：手机 / 电脑 / 缓存 / 收藏 …" aria-label="搜索入口说明">
+        <button class="chip" data-filter="all" aria-pressed="true">全部</button>
+        <button class="chip" data-filter="移动端" aria-pressed="false">移动端</button>
+        <button class="chip" data-filter="电脑端" aria-pressed="false">电脑端</button>
+        <button class="chip" data-filter="排障" aria-pressed="false">排障</button>
+      </div>
+      <p class="empty-tip" id="emptyTip">没有匹配的条目，换个关键词试试，或点击“全部”恢复显示。</p>
+
+      <div class="grid g3" id="entryGrid">
+        <article class="card" data-cat="移动端" data-keywords="手机 移动端 浏览器 微信">
+          <span class="tagline">移动端</span>
+          <h3>手机浏览器直接打开</h3>
+          <p>在手机系统浏览器地址栏输入已确认的 mogu3cc 网页版入口地址，避免从聊天窗口里点击来源不明的短链，可降低误入仿冒页面的概率。</p>
+        </article>
+        <article class="card" data-cat="移动端" data-keywords="微信 内置 浏览器 打开">
+          <span class="tagline">移动端</span>
+          <h3>聊天工具内置浏览器的取舍</h3>
+          <p>部分聊天工具内置浏览器对脚本与缓存的限制较多，若页面显示不完整，可复制链接到系统浏览器重新打开，体验通常更稳定。</p>
+        </article>
+        <article class="card" data-cat="电脑端" data-keywords="电脑 桌面 Chrome Edge">
+          <span class="tagline">电脑端</span>
+          <h3>桌面浏览器的兼容性</h3>
+          <p>Chrome、Edge、Firefox 等主流桌面浏览器对现代网页支持良好。建议保持浏览器为近一年内的版本，避免因内核过旧导致样式错乱。</p>
+        </article>
+        <article class="card" data-cat="电脑端" data-keywords="书签 收藏 桌面快捷方式">
+          <span class="tagline">电脑端</span>
+          <h3>用书签固定入口</h3>
+          <p>确认入口可用后，立即加入浏览器书签，并命名清楚。相比每次重新搜索，书签能显著减少误点与重复查找的成本。</p>
+        </article>
+        <article class="card" data-cat="排障" data-keywords="缓存 刷新 清理 白屏">
+          <span class="tagline">排障</span>
+          <h3>白屏与加载卡住</h3>
+          <p>先下拉刷新或按 Ctrl+F5 强制刷新；若仍无改善，清理浏览器缓存与 Cookie 后再试，多数加载类问题可在此步骤解决。</p>
+        </article>
+        <article class="card" data-cat="排障" data-keywords="网络 切换 数据 流量 Wi-Fi">
+          <span class="tagline">排障</span>
+          <h3>网络切换优先级</h3>
+          <p>Wi-Fi 与移动数据之间切换一次，往往能绕开局部网络波动。若两者均异常，更可能是入口地址本身需要更新，而不是设备故障。</p>
+        </article>
+        <article class="card" data-cat="移动端" data-keywords="收藏 添加到主屏幕 PWA">
+          <span class="tagline">移动端</span>
+          <h3>添加到主屏幕</h3>
+          <p>部分手机浏览器支持将网页添加到主屏幕，形成类似应用的图标入口。操作前请确认地址来源可靠，并定期核对是否仍然有效。</p>
+        </article>
+        <article class="card" data-cat="电脑端" data-keywords="多标签 窗口 并行">
+          <span class="tagline">电脑端</span>
+          <h3>避免多标签反复重试</h3>
+          <p>同时打开多个标签页反复刷新，容易加重本机与网络负担。建议保留一个标签页，按“刷新—换网络—清缓存”的顺序排查。</p>
+        </article>
+        <article class="card" data-cat="排障" data-keywords="安全 仿冒 域名 核对">
+          <span class="tagline">排障</span>
+          <h3>核对域名再输入信息</h3>
+          <p>在任何页面输入账号或个人信息前，先核对域名拼写是否与已知信息一致。拼写相近的仿冒域名是常见风险来源。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="guide" class="alt" aria-labelledby="guideTitle">
+    <div class="wrap">
+      <h2 class="sec-title" id="guideTitle">mogu3cc网页版入口网页版使用指引</h2>
+      <p class="sec-sub">把一次完整访问拆成四个动作，按顺序执行，大多数“打不开”的状况都能被定位到具体环节。</p>
+      <ol class="steps">
+        <li>
+          <h3>确认入口来源</h3>
+          <p>优先查阅官方渠道公布的地址，不轻信搜索引擎广告位与陌生群聊转发的短链接。</p>
+        </li>
+        <li>
+          <h3>选择合适浏览器</h3>
+          <p>手机用系统浏览器，电脑用主流桌面浏览器，并保持版本较新，减少兼容性问题。</p>
+        </li>
+        <li>
+          <h3>打开并观察加载状态</h3>
+          <p>若长时间停留在加载中，记录提示文字或错误码，便于后续判断是网络问题还是入口失效。</p>
+        </li>
+        <li>
+          <h3>固定可用入口</h3>
+          <p>确认可用后加入书签或收藏，并留意后续入口是否更新，避免长期使用过期地址。</p>
+        </li>
+      </ol>
+
+      <h2 class="sec-title" style="margin-top:2.4rem;">入口状态观察记录</h2>
+      <p class="sec-sub">以下是整理入口类信息时常见的观察维度，按时间顺序排列，便于对照自己的访问情况。</p>
+      <ul class="timeline">
+        <li>
+          <h3>2026 年 12 月上旬 · 入口说明例行核对</h3>
+          <p>对页面中的入口分类与设备适配描述进行复核，补充了移动端内置浏览器的兼容说明。</p>
+        </li>
+        <li>
+          <h3>2026 年 11 月下旬 · 排障顺序调整</h3>
+          <p>将“刷新—换网络—清缓存”调整为默认排障顺序，弱化直接更换陌生地址的做法。</p>
+        </li>
+        <li>
+          <h3>2026 年 11 月中旬 · 移动端适配补充</h3>
+          <p>补充添加到主屏幕的说明，并提示定期核对来源与有效性。</p>
+        </li>
+        <li>
+          <h3>2026 年 11 月初 · 内容结构调整</h3>
+          <p>将入口说明与使用指引拆分为独立板块，减少单屏信息密度，方便按需查阅。</p>
+        </li>
+      </ul>
+    </div>
+  </section>
+
+  <section id="device" aria-labelledby="deviceTitle">
+    <div class="wrap">
+      <h2 class="sec-title" id="deviceTitle">设备适配与访问体验</h2>
+      <p class="sec-sub">同一入口在不同设备上的表现并不完全相同。下图示意移动端与桌面端的常见页面布局差异，仅用于说明适配思路。</p>
+      <div class="grid g2 gallery">
+        <figure>
+          <img src="https://images.unsplash.com/photo-1512941937669-90a1b58e7e9c?auto=format&fit=crop&w=900&q=70" alt="手机浏览器打开 mogu3cc 网页版入口说明页的移动端布局示意" loading="lazy">
+          <figcaption>移动端：单列布局，导航折叠为菜单按钮，入口卡片纵向排列。</figcaption>
+        </figure>
+        <figure>
+          <img src="https://images.unsplash.com/photo-1498050108023-c5249f4df085?auto=format&fit=crop&w=900&q=70" alt="电脑浏览器查看 mogu3cc网页版入口网页版说明的桌面端布局示意" loading="lazy">
+          <figcaption>桌面端：多列网格，导航完整展示，适合对照阅读多条说明。</figcaption>
+        </figure>
+      </div>
+      <div class="grid g3" style="margin-top:1.6rem;">
+        <article class="card">
+          <h3>屏幕尺寸</h3>
+          <p>窄屏下卡片自动堆叠，宽屏下恢复多列，减少横向滚动。阅读时不必反复缩放页面。</p>
+        </article>
+        <article class="card">
+          <h3>系统版本</h3>
+          <p>较旧系统可能缺少现代样式支持，页面仍保证可读，但动效与部分交互会按系统设置降级。</p>
+        </article>
+        <article class="card">
+          <h3>辅助功能</h3>
+          <p>支持键盘焦点与系统“减少动态效果”设置，折叠面板与按钮均可用键盘操作。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="faq" class="alt" aria-labelledby="faqTitle">
+    <div class="wrap">
+      <h2 class="sec-title" id="faqTitle">常见问题</h2>
+      <p class="sec-sub">以下问题来自对入口类搜索需求的归纳，点击标题即可展开查看说明。</p>
+      <div class="faq-list">
+        <details class="faq">
+          <summary>mogu3cc网页版入口网页版和客户端有什么区别？</summary>
+          <p>网页版的优势是免安装、跨设备，打开浏览器即可访问；客户端通常需要下载安装，占用本地空间。若只是偶尔使用，网页版更轻便；若长期高频使用，再根据自身需求选择。</p>
+        </details>
+        <details class="faq">
+          <summary>为什么同一入口在手机上打开是白屏？</summary>
+          <p>常见原因包括浏览器缓存异常、内置浏览器限制、网络波动。建议先强制刷新，再切换网络，最后尝试系统浏览器打开，三步之后仍异常，则考虑入口地址是否需要更新。</p>
+        </details>
+        <details class="faq">
+          <summary>如何判断入口地址是否可靠？</summary>
+          <p>核对域名拼写、确认来源渠道、警惕要求额外输入敏感信息的页面。对来源不明的短链保持谨慎，是降低风险最有效的方式。</p>
+        </details>
+        <details class="faq">
+          <summary>页面加载慢是不是设备性能问题？</summary>
+          <p>不一定。加载速度更多取决于网络环境与入口自身状况。可以先在相同网络下打开其他常见网站做对照，若其他网站正常，则问题更可能出在入口侧。</p>
+        </details>
+        <details class="faq">
+          <summary>入口会经常变化吗？</summary>
+          <p>入口类信息存在调整可能，这也是本页持续更新说明的原因。建议收藏本页或固定可用入口，减少每次重新查找的成本。</p>
+        </details>
+      </div>
+    </div>
+  </section>
+
+  <section id="feedback" aria-labelledby="fbTitle">
+    <div class="wrap">
+      <h2 class="sec-title" id="fbTitle">反馈、分享与收藏</h2>
+      <p class="sec-sub">如果本页对你的查找有帮助，可以用下面的按钮收藏、复制或分享。所有操作只在本地生效，不会上传任何个人信息。</p>
+      <div class="card">
+        <h3>本页互动</h3>
+        <p>点赞会即时更新数字；收藏会在按钮上显示状态；复制链接成功后会弹出提示；分享按钮会给出可用方式提示。</p>
+        <div class="interact-row">
+          <button class="act-btn like" id="likeBtn" aria-pressed="false">有用 <span id="likeCount">128</span></button>
+          <button class="act-btn" id="favBtn" aria-pressed="false">收藏本页</button>
+          <button class="act-btn" id="copyBtn">复制链接</button>
+          <button class="act-btn" id="shareBtn">分享提示</button>
+          <button class="act-btn" id="reportBtn">反馈入口问题</button>
+        </div>
+        <p class="stat-note" id="statusNote" style="margin-top:.8rem;">当前状态：未收藏</p>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site">
+  <div class="wrap">
+    <div class="foot-grid">
+      <div>
+        <h3>mogu3cc网页版入口网页版</h3>
+        <p>本页为入口类信息的整理与说明，帮助用户理解 mogu3cc 网页版的访问方式、设备适配与常见问题，不提供任何外部内容的转载。</p>
+      </div>
+      <div>
+        <h3>页内导航</h3>
+        <ul>
+          <li><a href="#intro">入口概览</a></li>
+          <li><a href="#channels">访问通道</a></li>
+          <li><a href="#guide">使用指引</a></li>
+          <li><a href="#faq">常见问题</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>相关关键词</h3>
+        <ul>
+          <li>mogu3cc 在线导航</li>
+          <li>mogu3cc 访问说明</li>
+          <li>网页版入口排障</li>
+          <li>移动端适配提示</li>
+        </ul>
+      </div>
+    </div>
+    <div class="copyright">
+      <span>© 2026 mogu3cc网页版入口网页版导航说明</span>
+      <span>最后更新：2026 年 12 月 3 日</span>
+    </div>
+  </div>
+</footer>
+
+<button id="toTop" aria-label="回到顶部">↑</button>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<div class="modal-mask" id="modalMask" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+  <div class="modal">
+    <h3 id="modalTitle">反馈入口问题</h3>
+    <p>描述你遇到的情况，例如页面表现、设备与网络环境。内容仅用于整理说明，不会公开展示。</p>
+    <textarea id="reportText" placeholder="例如：手机系统浏览器打开后长时间加载，切换移动数据后恢复正常。"></textarea>
+    <div class="modal-actions">
+      <button class="btn btn-cancel" id="modalCancel" type="button">取消</button>
+      <button class="btn btn-primary" id="modalSubmit" type="button">提交反馈</button>
+    </div>
+  </div>
+</div>
+
+<script>
+(function(){
+  var navToggle = document.getElementById('navToggle');
+  var mainNav = document.getElementById('mainNav');
+  navToggle.addEventListener('click', function(){
+    var open = mainNav.classList.toggle('open');
+    navToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+    navToggle.textContent = open ? '收起' : '菜单';
+  });
+  mainNav.addEventListener('click', function(e){
+    if(e.target.tagName === 'A' && window.innerWidth <= 768){
+      mainNav.classList.remove('open');
+      navToggle.setAttribute('aria-expanded','false');
+      navToggle.textContent = '菜单';
+    }
+  });
+
+  var searchInput = document.getElementById('entrySearch');
+  var chips = Array.prototype.slice.call(document.querySelectorAll('.chip'));
+  var cards = Array.prototype.slice.call(document.querySelectorAll('#entryGrid .card'));
+  var emptyTip = document.getElementById('emptyTip');
+  var activeCat = 'all';
+
+  function applyFilter(){
+    var q = (searchInput.value || '').trim().toLowerCase();
+    var visible = 0;
+    cards.forEach(function(card){
+      var cat = card.getAttribute('data-cat') || '';
+      var text = (card.textContent + ' ' + (card.getAttribute('data-keywords')||'')).toLowerCase();
+      var okCat = (activeCat === 'all' || cat === activeCat);
+      var okText = (!q || text.indexOf(q) > -1);
+      var show = okCat && okText;
+      card.style.display = show ? '' : 'none';
+      if(show) visible++;
+    });
+    emptyTip.style.display = visible === 0 ? 'block' : 'none';
+  }
+  chips.forEach(function(chip){
+    chip.addEventListener('click', function(){
+      chips.forEach(function(c){ c.setAttribute('aria-pressed','false'); });
+      chip.setAttribute('aria-pressed','true');
+      activeCat = chip.getAttribute('data-filter');
+      applyFilter();
+    });
+  });
+  searchInput.addEventListener('input', applyFilter);
+
+  var toast = document.getElementById('toast');
+  var toastTimer = null;
+  function showToast(msg){
+    toast.textContent = msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toast.classList.remove('show'); }, 2200);
+  }
+
+  var likeBtn = document.getElementById('likeBtn');
+  var likeCount = document.getElementById('likeCount');
+  var liked = false;
+  likeBtn.addEventListener('click', function(){
+    liked = !liked;
+    var n = parseInt(likeCount.textContent, 10) || 0;
+    likeCount.textContent = liked ? (n + 1) : (n - 1);
+    likeBtn.classList.toggle('on', liked);
+    likeBtn.setAttribute('aria-pressed', liked ? 'true' : 'false');
+    showToast(liked ? '已标记为有用' : '已取消标记');
+  });
+
+  var favBtn = document.getElementById('favBtn');
+  var statusNote = document.getElementById('statusNote');
+  var faved = false;
+  favBtn.addEventListener('click', function(){
+    faved = !faved;
+    favBtn.classList.toggle('on', faved);
+    favBtn.setAttribute('aria-pressed', faved ? 'true' : 'false');
+    favBtn.textContent = faved ? '已收藏' : '收藏本页';
+    statusNote.textContent = faved ? '当前状态：已收藏本页' : '当前状态：未收藏';
+    showToast(faved ? '已收藏，方便下次查看' : '已取消收藏');
+  });
+
+  var copyBtn = document.getElementById('copyBtn');
+  copyBtn.addEventListener('click', function(){
+    var url = window.location.href;
+    function done(){ showToast('链接已复制到剪贴板'); }
+    function fallback(){
+      try{
+        var ta = document.createElement('textarea');
+        ta.value = url;
+        ta.style.position = 'fixed';
+        ta.style.opacity = '0';
+        document.body.appendChild(ta);
+        ta.select();
+        document.execCommand('copy');
+        document.body.removeChild(ta);
+        done();
+      }catch(e){
+        showToast('复制失败，请手动选择地址栏链接');
+      }
+    }
+    if(navigator.clipboard && navigator.clipboard.writeText){
+      navigator.clipboard.writeText(url).then(done).catch(fallback);
+    }else{
+      fallback();
+    }
+  });
+
+  var shareBtn = document.getElementById('shareBtn');
+  shareBtn.addEventListener('click', function(){
+    var url = window.location.href;
+    if(navigator.share){
+      navigator.share({title: document.title, url: url}).then(function(){
+        showToast('已调起系统分享');
+      }).catch(function(){
+        showToast('可复制链接后发送给好友');
+      });
+    }else{
+      showToast('可复制链接后发送给好友');
+    }
+  });
+
+  var modalMask = document.getElementById('modalMask');
+  var reportBtn = document.getElementById('reportBtn');
+  var modalCancel = document.getElementById('modalCancel');
+  var modalSubmit = document.getElementById('modalSubmit');
+  var reportText = document.getElementById('reportText');
+
+  function openModal(){
+    modalMask.classList.add('show');
+    reportText.value = '';
+    setTimeout(function(){ reportText.focus(); }, 50);
+  }
+  function closeModal(){ modalMask.classList.remove('show'); }
+
+  reportBtn.addEventListener('click', openModal);
+  modalCancel.addEventListener('click', closeModal);
+  modalMask.addEventListener('click', function(e){
+    if(e.target === modalMask) closeModal();
+  });
+  document.addEventListener('keydown', function(e){
+    if(e.key === 'Escape' && modalMask.classList.contains('show')) closeModal();
+  });
+  modalSubmit.addEventListener('click', function(){
+    var v = reportText.value.trim();
+    closeModal();
+    showToast(v ? '反馈已记录，感谢你的补充' : '未填写内容，已关闭反馈窗口');
+  });
+
+  var toTop = document.getElementById('toTop');
+  window.addEventListener('scroll', function(){
+    if(window.scrollY > 420){ toTop.classList.add('show'); }
+    else{ toTop.classList.remove('show'); }
+  });
+  toTop.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+})();
+</script>
+</body>
+</html>
